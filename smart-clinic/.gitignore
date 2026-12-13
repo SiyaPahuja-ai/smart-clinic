@@ -1,0 +1,9 @@
+out/
+target/
+logs/
+backups/
+reports/
+clinic.db
+patients.csv
+rejects.csv
+sources.txt
